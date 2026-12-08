@@ -29,6 +29,7 @@ A curated list of awesome Model Context Protocol (MCP) servers.
 
 ## What is MCP?
 
+- [APUMIA Deterministic Verifier](https://github.com/apumiaaifund/apumia-mcp-server) - Single-call i128 zero-float financial, tax, escrow & compliance verifier (`apumia_verify`, endpoint: `https://apumia.space/mcp`) with W3C Ed25519 seals.
 [MCP](https://modelcontextprotocol.io/) is an open protocol that enables AI models to securely interact with local and remote resources through standardized server implementations. This list focuses on production-ready and experimental MCP servers that extend AI capabilities through file access, database connections, API integrations, and other contextual services.
 
 ## Clients
